@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이경희 컨설턴트 | 삼성생명</title>
+  <meta property="og:title" content="이경희 컨설턴트 | 삼성생명" />
+  <meta property="og:description" content="삼성생명 공식 컨설턴트 이경희 · 지금 바로 상담받아보세요" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --blue: #1565C0;
+      --blue-dark: #003A8C;
+      --blue-light: #E3F0FF;
+      --accent: #FFB800;
+      --text: #1A1A2E;
+      --text-mid: #4A5568;
+      --text-light: #718096;
+      --white: #FFFFFF;
+      --bg: #F5F9FF;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Noto Sans KR', sans-serif; background: var(--bg); max-width: 480px; margin: 0 auto; }
+    .card-img-wrap { width: 100%; }
+    .card-img-wrap img { width: 100%; display: block; }
+    .call-wrap { background: var(--blue-dark); padding: 16px 24px; }
+    .call-btn {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      width: 100%; padding: 16px; background: var(--white); color: var(--blue-dark);
+      border-radius: 14px; font-size: 16px; font-weight: 700; text-decoration: none;
+      letter-spacing: 0.5px; border: none; cursor: pointer; transition: opacity 0.15s;
+    }
+    .call-btn:active { opacity: 0.8; }
+    .call-icon { width: 32px; height: 32px; background: var(--blue-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+    .call-number { font-size: 13px; color: var(--text-light); font-weight: 400; margin-left: 4px; }
+    .divider { height: 5px; background: linear-gradient(90deg, var(--accent), #FFD700, var(--accent)); }
+    .promo-section { background: var(--white); padding: 32px 20px 40px; }
+    .promo-label { display: flex; align-items: center; gap: 8px; margin-bottom: 18px; }
+    .promo-badge { background: var(--blue); color: white; font-size: 10px; font-weight: 700; padding: 3px 10px; border-radius: 4px; letter-spacing: 1.5px; }
+    .promo-date { font-size: 11px; color: var(--text-light); }
+    .promo-card { border: 1.5px solid #CCE0FF; border-radius: 18px; overflow: hidden; }
+    .promo-head { background: linear-gradient(135deg, var(--blue) 0%, var(--blue-dark) 100%); padding: 22px 20px 18px; position: relative; }
+    .promo-hot { position: absolute; top: 14px; right: 14px; background: var(--accent); color: #1A1000; font-size: 10px; font-weight: 700; padding: 4px 10px; border-radius: 20px; }
+    .promo-name { font-family: 'Noto Serif KR', serif; font-size: 19px; font-weight: 700; color: white; margin-bottom: 5px; line-height: 1.3; }
+    .promo-sub { font-size: 12px; color: rgba(255,255,255,0.72); }
+    .promo-body { padding: 22px 20px; }
+    .benefit-list { list-style: none; margin-bottom: 18px; }
+    .benefit-list li { display: flex; align-items: flex-start; gap: 10px; padding: 10px 0; border-bottom: 1px dashed #E3F0FF; font-size: 14px; color: var(--text-mid); line-height: 1.55; }
+    .benefit-list li:last-child { border-bottom: none; }
+    .b-icon { width: 22px; height: 22px; background: var(--blue-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; flex-shrink: 0; margin-top: 1px; }
+    .tip-box { background: var(--blue-light); border-left: 3px solid var(--blue); border-radius: 10px; padding: 14px 16px; font-size: 13px; color: var(--blue-dark); line-height: 1.65; margin-bottom: 20px; }
+    .tip-box strong { color: var(--blue); }
+    .detail-btn { display: block; width: 100%; padding: 15px; background: var(--blue); color: white; text-align: center; border-radius: 12px; font-size: 14px; font-weight: 700; text-decoration: none; letter-spacing: 0.5px; border: none; cursor: pointer; transition: background 0.2s; }
+    .detail-btn:active { background: var(--blue-dark); }
+    .links-section { background: var(--bg); padding: 32px 20px 48px; }
+    .links-title { font-size: 12px; font-weight: 700; color: var(--text-light); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 14px; }
+    .link-item { display: flex; align-items: center; gap: 14px; padding: 15px 16px; background: white; border-radius: 14px; text-decoration: none; margin-bottom: 10px; border: 1px solid #E3EEFF; transition: border-color 0.2s, transform 0.15s; }
+    .link-item:active { transform: scale(0.98); border-color: var(--blue); }
+    .l-icon { width: 42px; height: 42px; border-radius: 12px; background: var(--blue-light); display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+    .l-text { flex: 1; }
+    .l-name { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 2px; }
+    .l-desc { font-size: 11px; color: var(--text-light); line-height: 1.4; }
+    .l-arrow { color: #CBD5E0; font-size: 16px; }
+    footer { background: var(--blue-dark); padding: 22px 20px; text-align: center; }
+    footer p { font-size: 10px; color: rgba(255,255,255,0.38); line-height: 1.9; }
+  </style>
+</head>
+<body>
+
+  <!-- 명함 이미지 -->
+  <div class="card-img-wrap">
+    <img src="이경희 프사.png" alt="이경희 컨설턴트 명함" />
+  </div>
+
+  <!-- ★★★ 수정1: 전화번호 ★★★
+       010-0000-0000 을 찾아서 실제 번호로 바꾸세요 (2곳) -->
+  <div class="call-wrap">
+    <a href="tel:010-9657-0080" class="call-btn">
+      <div class="call-icon">📞</div>
+      <span>지금 바로 전화 연결<span class="call-number">010-9657-0080</span></span>
+    </a>
+  </div>
+
+  <div class="divider"></div>
+
+  <style>
+    /* 추가 스타일 */
+    .promo-tag { display: inline-block; background: var(--accent); color: #1A1000; font-size: 10px; font-weight: 700; padding: 3px 10px; border-radius: 20px; margin-bottom: 8px; }
+    .stat-row { display: flex; gap: 8px; margin-bottom: 16px; }
+    .stat-box { flex: 1; background: var(--blue-dark); border-radius: 10px; padding: 10px 8px; text-align: center; }
+    .stat-num { font-size: 16px; font-weight: 700; color: var(--accent); line-height: 1.2; }
+    .stat-label { font-size: 10px; color: rgba(255,255,255,0.7); margin-top: 2px; line-height: 1.3; }
+    .table-wrap { border: 1.5px solid #CCE0FF; border-radius: 12px; overflow: hidden; margin-bottom: 16px; }
+    .table-head { display: grid; grid-template-columns: 1fr 80px 80px; background: var(--blue); padding: 8px 12px; }
+    .table-head span { font-size: 11px; font-weight: 700; color: white; text-align: center; }
+    .table-head span:first-child { text-align: left; }
+    .table-row { display: grid; grid-template-columns: 1fr 80px 80px; padding: 9px 12px; border-top: 1px dashed #E3F0FF; background: white; }
+    .table-row:nth-child(even) { background: #F7FBFF; }
+    .table-row span { font-size: 12px; color: var(--text-mid); text-align: center; }
+    .table-row span:first-child { text-align: left; color: var(--text); font-weight: 500; }
+    .table-row .male { color: var(--blue); font-weight: 700; }
+    .table-row .female { color: #E91E8C; font-weight: 700; }
+    .table-row.highlight { background: #FFF8E1; }
+    .table-row.highlight span:first-child { color: var(--blue-dark); font-weight: 700; }
+    .table-total { display: grid; grid-template-columns: 1fr 80px 80px; padding: 10px 12px; background: var(--blue-dark); }
+    .table-total span { font-size: 13px; font-weight: 700; color: white; text-align: center; }
+    .table-total span:first-child { text-align: left; }
+    .notice-box { background: #FFF3E0; border-left: 3px solid var(--accent); border-radius: 8px; padding: 10px 12px; font-size: 11px; color: #7B4F00; line-height: 1.7; margin-bottom: 16px; }
+    .right-box { background: var(--blue-light); border-radius: 12px; padding: 14px; margin-bottom: 16px; }
+    .right-box-title { font-size: 12px; font-weight: 700; color: var(--blue-dark); margin-bottom: 10px; }
+    .right-row { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px dashed #CCE0FF; font-size: 12px; }
+    .right-row:last-child { border-bottom: none; }
+    .right-row .r-label { color: var(--text-mid); }
+    .right-row .r-val { font-weight: 700; color: var(--blue-dark); }
+    .right-row .r-val.accent { color: var(--accent); }
+  </style>
+
+  <section class="promo-section" style="padding:20px;">
+    <div class="promo-label">
+      <span class="promo-badge">PROMOTION</span>
+      <span class="promo-date">2026년 4월 추천 상품</span>
+    </div>
+    <img src="치매.png"
+         alt="삼성생명 치매통합치료비 특약"
+         style="width:100%; border-radius:16px; display:block;" />
+    <a href="tel:010-9657-0080"
+       style="display:block; margin-top:16px; padding:15px;
+              background:#1565C0; color:white; text-align:center;
+              border-radius:12px; font-size:14px; font-weight:700;
+              text-decoration:none; letter-spacing:0.5px;">
+      📞 지금 바로 상담받기 →
+    </a>
+  </section>
+
+  <section class="links-section">
+    <div class="links-title">보험 인사이트</div>
+
+    <a href="https://www.instagram.com/p/DXD4gPhGjgJ/?igsh=MTJsdGFtaHE1cHdlcA==" class="link-item" target="_blank">
+      <div class="l-icon">🧠</div>
+      <div class="l-text">
+        <div class="l-name">레켐비, 1년에 3,000만원으로 치매를 늦출 수 있다면?</div>
+        <div class="l-desc">알츠하이머 신약 레켐비 완벽 정리 · 치료비·효과·자가진단</div>
+      </div>
+      <span class="l-arrow">›</span>
+    </a>
+
+    <a href="https://www.instagram.com/p/DXEWhMNmtW-/?igsh=MWFiNG1nbXNqc2Jrdg==" class="link-item" target="_blank">
+      <div class="l-icon">📋</div>
+      <div class="l-text">
+        <div class="l-name">월 6만원 실손보험료, 5,000원대로 낮아진다?</div>
+        <div class="l-desc">5세대 실손 갈아타기 · 유리한 경우 vs 손해인 경우</div>
+      </div>
+      <span class="l-arrow">›</span>
+    </a>
+
+    <a href="https://www.instagram.com/p/DXGAPNWgVyt/?igsh=MXB2YjFqMzQzbXN3Mw==" class="link-item" target="_blank">
+      <div class="l-icon">🏥</div>
+      <div class="l-text">
+        <div class="l-name">암보험금 소멸시효 없다? 10년 전 자살보험금 사태 되풀이되나</div>
+        <div class="l-desc">2010~2018년 암보험 가입자 · 지금 바로 확인하세요</div>
+      </div>
+      <span class="l-arrow">›</span>
+    </a>
+
+    <a href="https://www.instagram.com/p/DXEjCcFmkgy/?igsh=bnhrdmt4ejduYWRj" class="link-item" target="_blank">
+      <div class="l-icon">☀️</div>
+      <div class="l-text">
+        <div class="l-name">30대 비타민D 부족하면 16년 후 뇌에 이게 쌓입니다</div>
+        <div class="l-desc">치매 단백질 · 한국인 비타민D 실태 · 지금 당장 할 수 있는 것</div>
+      </div>
+      <span class="l-arrow">›</span>
+    </a>
+
+    <!-- 상담 전화 버튼 -->
+    <a href="tel:010-9657-0080" class="link-item" style="background:#003A8C; border-color:#003A8C;">
+      <div class="l-icon" style="background:rgba(255,255,255,0.15);">📞</div>
+      <div class="l-text">
+        <div class="l-name" style="color:white;">지금 바로 전화 상담</div>
+        <div class="l-desc" style="color:rgba(255,255,255,0.7);">010-9657-0080 · 삼성생명 이경희 컨설턴트</div>
+      </div>
+      <span class="l-arrow" style="color:rgba(255,255,255,0.5);">›</span>
+    </a>
+
+  </section>
+
+  <footer>
+    <p>
+      삼성생명보험 주식회사<br/>
+      본 페이지는 공식 컨설턴트 개인 안내 페이지입니다.<br/>
+      © 2025 이경희 컨설턴트
+    </p>
+  </footer>
+
+</body>
+</html>
